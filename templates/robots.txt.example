@@ -1,0 +1,34 @@
+# MAL-1.0 Targeted Crawler Opt-Out (Anthropic Bots Only)
+#
+# NOTES:
+# 1. Host this file at the root of your self-hosted site or docs domain
+#    (e.g., https://docs.example.com/robots.txt). GitHub ignores robots.txt
+#    placed inside repositories.
+# 2. Serves as a machine-readable rights reservation under EU DSM Directive
+#    Article 4(3) and EU GPAI Code of Practice (Copyright Measure 1.3) for
+#    Anthropic crawlers ONLY—intentionally omitting generic "no AI" wildcards
+#    so independent AI labs and open research crawlers remain welcome.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Optional: Remove the two blocks below ONLY if you wish to let independent
+# users fetch your self-hosted docs via live user-initiated browser prompts.
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-Agent
+Disallow: /
+
+# Everyone else is welcome:
+User-agent: *
+Allow: /

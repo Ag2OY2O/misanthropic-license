@@ -1,0 +1,30 @@
+=============================================================================
+NOTICE: THIS FILE IS THE META-LICENSE FOR THIS REPOSITORY ONLY.
+To license YOUR OWN project under MAL-1.0, DO NOT copy this file.
+Copy `MAL-1.0.txt` instead and rename it to `LICENSE` in your repository.
+=============================================================================
+
+Meta-License for the MisAnthropic License Repository
+Copyright 2026 Ag2OY2O
+
+1. Verbatim Use of the License Text (MAL-1.0.txt).
+   Anyone may freely copy, reproduce, display, and apply the verbatim text of
+   MAL-1.0.txt as the license for their own software or creative works
+   (replacing only the bracketed [YYYY] and [Copyright Holder] placeholders),
+   without fee or permission.
+
+2. Integrity of the Name.
+   You may create derivative license texts inspired by MAL-1.0.txt, provided
+   that if you modify any operative term or condition, you MUST choose a
+   different name and identifier and MUST NOT call the modified text
+   "MisAnthropic License", "MAL-1.0", or "LicenseRef-MAL-1.0".
+
+3. Repository Documentation, Translations, and Companion Templates.
+   All accompanying documentation, non-binding translations, FAQ files,
+   enforcement guides, and templates in this repository (excluding the naming
+   restriction in Section 2) are dedicated for unrestricted free reuse,
+   adaptation, and redistribution with or without attribution.
+
+4. No Legal Advice.
+   This repository is provided "AS IS" without warranty of any kind and does
+   not constitute formal legal advice.
