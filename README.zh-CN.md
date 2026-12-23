@@ -4,7 +4,7 @@
 
 [![License: MAL-1.0](https://img.shields.io/badge/License-MAL--1.0-crimson.svg)](./MAL-1.0.txt)
 [![SPDX: LicenseRef-MAL-1.0](https://img.shields.io/badge/SPDX-LicenseRef--MAL--1.0-blue.svg)](./docs/ADOPTING.zh-CN.md)
-[![Category: Source-Available](https://img.shields.io/badge/Category-Source--Available-orange.svg)](#使用前务必知情)
+[![Category: Source-Available](https://img.shields.io/badge/Category-Source--Available-orange.svg)](#使用前务必知情不画大饼)
 
 > **对 Anthropic：** 保留一切权利。零版权授权、零专利授权、无日落逃生舱、全套法定追责（DMCA § 512 与欧盟 DSM 第 4(3) 条）。  
 > **对地球上其余所有人：** 宽松版权自由 + 显式专利护盾 + 零传染闭源自由 + 铁壁级安全港。
@@ -13,9 +13,7 @@
 
 ## 为什么做 MAL-1.0？
 
-开放生态靠的是对等，而不是“单向白嫖公域代码，回头反手封锁公众研究”的双标铁幕。
-
-现有的抗议型协议通常有两个硬伤：要么缺少显式专利授权，要么排他写得太糙，把用 AI 写代码的普通程序员、闭源商业公司、云厂商和独立开源大模型团队全卷进了法务雷区。
+MAL-1.0 直接起因于 **Anthropic 2026 年 12 月 18 日发布的公告**——在下一代 Opus 模型中默认封锁公众的 LLM 预训练研究，同时豁免其自家内部研究模型——并针对随后出现的第一波抗议型协议留下的工程与误伤缺陷进行了彻底重构。完整时间线与一手信源见 **[背景说明](./docs/BACKGROUND.zh-CN.md)**（[English](./docs/BACKGROUND.md)）。
 
 **MAL-1.0** 的设计目标像一把精准的手术刀：
 1. **对 99.9% 的人无限宽容**：允许任意商用、私有魔改、静态链接闭源交付，并提供显式专利授权与严格窄范围防卫终止——自有业务代码**绝不被传染**。
@@ -62,9 +60,10 @@
 | :--- | :--- |
 | [`MAL-1.0.txt`](./MAL-1.0.txt) | **唯一具有法律效力的英文规范正文**（采用者复制为 `LICENSE`） |
 | [`translations/MAL-1.0.zh-CN.md`](./translations/MAL-1.0.zh-CN.md) | 非约束性中文参考译文（仅供阅读理解） |
-| [`docs/ADOPTING.zh-CN.md`](./docs/ADOPTING.zh-CN.md) | 接入指南：SPDX 写法、包管理器配置、依赖隔离与欧盟机读拒爬实操 |
-| [`docs/LEGAL_FAQ.zh-CN.md`](./docs/LEGAL_FAQ.zh-CN.md) | 给程序员、闭源公司、开源大模型团队与法务的排雷答疑 |
-| [`docs/ENFORCEMENT.zh-CN.md`](./docs/ENFORCEMENT.zh-CN.md) | 维权实操手册：发现 Anthropic 违约怎么固证、发 DMCA 与走欧盟投诉 |
+| [`docs/BACKGROUND.zh-CN.md`](./docs/BACKGROUND.zh-CN.md) | 撰写缘由、直接导火索、可核验时间线与设计取舍（[English](./docs/BACKGROUND.md)） |
+| [`docs/ADOPTING.zh-CN.md`](./docs/ADOPTING.zh-CN.md) | 接入指南：SPDX 写法、包管理器配置、依赖隔离与欧盟机读拒爬实操（[English](./docs/ADOPTING.md)） |
+| [`docs/LEGAL_FAQ.zh-CN.md`](./docs/LEGAL_FAQ.zh-CN.md) | 给程序员、闭源公司、开源大模型团队与法务的排雷答疑（[English](./docs/LEGAL_FAQ.md)） |
+| [`docs/ENFORCEMENT.zh-CN.md`](./docs/ENFORCEMENT.zh-CN.md) | 维权实操手册：发现 Anthropic 违约怎么固证、发 DMCA 与走欧盟投诉（[English](./docs/ENFORCEMENT.md)） |
 | [`templates/`](./templates/) | `NOTICE.template` 与定向 `robots.txt.example` |
 | [`CHANGELOG.zh-CN.md`](./CHANGELOG.zh-CN.md) | 版本变更日志（[English](./CHANGELOG.md)） |
 

@@ -4,7 +4,7 @@
 
 [![License: MAL-1.0](https://img.shields.io/badge/License-MAL--1.0-crimson.svg)](./MAL-1.0.txt)
 [![SPDX: LicenseRef-MAL-1.0](https://img.shields.io/badge/SPDX-LicenseRef--MAL--1.0-blue.svg)](./docs/ADOPTING.md)
-[![Category: Source-Available](https://img.shields.io/badge/Category-Source--Available-orange.svg)](#important-caveats)
+[![Category: Source-Available](https://img.shields.io/badge/Category-Source--Available-orange.svg)](#important-caveats-no-sugarcoating)
 
 > **To Anthropic:** All rights reserved. Zero copyright grant, zero patent grant, no sunset escape hatch, full statutory enforcement (DMCA § 512 & EU DSM Art. 4(3)).  
 > **To everyone else on Earth:** Permissive copyright freedom + explicit patent shield + zero copyleft contagion + ironclad safe harbors.
@@ -13,9 +13,7 @@
 
 ## Why MAL-1.0 Exists
 
-Open ecosystems run on reciprocity, not asymmetric walls where a frontier lab ingests public work while restricting the public from open research.
-
-Existing protest licenses typically fail on one of two fronts: they omit explicit patent protection, or they draft exclusions so broadly that innocent developers, cloud platforms, closed-source commercial vendors, and independent AI researchers get caught in the crossfire.
+MAL-1.0 was created in direct response to **Anthropic's December 18, 2026 announcement** restricting public LLM pre-training research on its next Opus model while exempting its own internal research models—and to fix the engineering gaps exposed by the first wave of protest licenses that followed. See **[Background & Context](./docs/BACKGROUND.md)** ([中文](./docs/BACKGROUND.zh-CN.md)) for the verified timeline and primary sources.
 
 **MAL-1.0** is engineered as a surgical boundary:
 1. **Unconditional generosity for 99.9% of the world**: Commercial use, private modifications, closed-source static linking, and independent multi-model research are fully welcome—backed by an explicit patent grant and strictly narrow defensive patent retaliation.
@@ -62,9 +60,10 @@ Optional companion files:
 | :--- | :--- |
 | [`MAL-1.0.txt`](./MAL-1.0.txt) | **Sole legally binding specification** (copy as `LICENSE`) |
 | [`translations/MAL-1.0.zh-CN.md`](./translations/MAL-1.0.zh-CN.md) | Non-binding Chinese reference translation |
-| [`docs/ADOPTING.md`](./docs/ADOPTING.md) | Package manager metadata, SPDX headers, dependency isolation & EU machine-readable signals |
-| [`docs/LEGAL_FAQ.md`](./docs/LEGAL_FAQ.md) | Plain-language answers for developers, commercial vendors, AI labs & legal counsel |
-| [`docs/ENFORCEMENT.md`](./docs/ENFORCEMENT.md) | Practical playbook for evidence collection, DMCA § 512 takedowns & EU TDM complaints |
+| [`docs/BACKGROUND.md`](./docs/BACKGROUND.md) | Direct trigger, verified timeline, and design rationale ([中文](./docs/BACKGROUND.zh-CN.md)) |
+| [`docs/ADOPTING.md`](./docs/ADOPTING.md) | Package manager metadata, SPDX headers, dependency isolation & EU machine-readable signals ([中文](./docs/ADOPTING.zh-CN.md)) |
+| [`docs/LEGAL_FAQ.md`](./docs/LEGAL_FAQ.md) | Plain-language answers for developers, commercial vendors, AI labs & legal counsel ([中文](./docs/LEGAL_FAQ.zh-CN.md)) |
+| [`docs/ENFORCEMENT.md`](./docs/ENFORCEMENT.md) | Practical playbook for evidence collection, DMCA § 512 takedowns & EU TDM complaints ([中文](./docs/ENFORCEMENT.zh-CN.md)) |
 | [`templates/`](./templates/) | `NOTICE.template` and targeted `robots.txt.example` |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Version history ([中文](./CHANGELOG.zh-CN.md)) |
 
